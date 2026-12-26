@@ -1,4 +1,4 @@
-from main import app, health_check, root
+from app.main import app, health_check, root
 
 
 def test_root_returns_api_information() -> None:
